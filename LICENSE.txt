@@ -1,0 +1,40 @@
+MIT License — with attribution requirement
+
+Copyright (c) 2026 Raj Developer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. ATTRIBUTION
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. VISIBLE CREDIT
+   Any deployment, fork, or derivative of this project must retain a visible,
+   unmodified credit to "Raj Developer" on every rendered page. The credit may
+   be restyled but must remain legible, present on every page, and must not be
+   hidden with display:none, visibility:hidden, opacity:0, or zero-size
+   clipping.
+
+3. NO FALSE ORIGIN
+   Forks may add their own credits but may not remove, replace, or reorder the
+   original credit so as to imply Raj Developer was not the original author.
+
+4. SOURCE MARKERS
+   The /*! ... */ banner in watermark.js and the header comments of the
+   source files must be preserved.
+
+Violation of clauses 2-4 terminates the license grant until the credit is
+restored.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

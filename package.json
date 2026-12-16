@@ -1,0 +1,8 @@
+{
+  "name": "smsdrain",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "author": "Raj Developer",
+  "engines": { "node": ">=18" }
+}

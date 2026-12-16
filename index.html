@@ -1,0 +1,92 @@
+
+<div class="scan"></div>
+
+<header>
+<pre class="logo"> ███████╗███╗   ███╗███████╗██████╗ ██████╗  █████╗ ██╗███╗   ██╗
+ ██╔════╝████╗ ████║██╔════╝██╔══██╗██╔══██╗██╔══██╗██║████╗  ██║
+ ███████╗██╔████╔██║███████╗██║  ██║██████╔╝███████║██║██╔██╗ ██║
+ ╚════██║██║╚██╔╝██║╚════██║██║  ██║██╔══██╗██╔══██║██║██║╚██╗██║
+ ███████║██║ ╚═╝ ██║███████║██████╔╝██║  ██║██║  ██║██║██║ ╚████║
+ ╚══════╝╚═╝     ╚═╝╚══════╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝
+</pre>
+<p class="tag">// free forever · no login · no signup</p>
+
+<div class="mode">
+  <span class="hot">100% free</span>
+  <span>no account</span>
+  <span>no api key</span>
+  <span>15 public endpoints</span>
+</div>
+</header>
+
+<main>
+<section class="term">
+  <div class="bar"><span>root@drain:~$</span> ./run.sh</div>
+
+  <label class="lbl" for="phone">target_number</label>
+  <input id="phone" type="tel" inputmode="numeric" placeholder="9876543210" maxlength="15" autocomplete="off">
+
+  <label class="lbl">payload_size</label>
+  <div class="chips" id="counts">
+    <button type="button" data-v="10" class="chip on">10</button>
+    <button type="button" data-v="20" class="chip">20</button>
+    <button type="button" data-v="30" class="chip">30</button>
+  </div>
+
+  <label class="lbl">vector</label>
+  <div class="chips" id="modes">
+    <button type="button" data-v="sms" class="chip on">sms</button>
+    <button type="button" data-v="call" class="chip">call</button>
+    <button type="button" data-v="both" class="chip">both</button>
+  </div>
+
+  <label class="agree">
+    <input type="checkbox" id="agree">
+    <span>I accept the <a href="#" id="openTerms">terms &amp; conditions</a></span>
+  </label>
+
+  <button id="go" class="exec">[ execute ]</button>
+  <p id="err" class="err"></p>
+</section>
+
+<section class="out">
+  <div class="bar"><span>stdout</span><span id="stat">idle</span></div>
+  <pre id="log">awaiting input<span class="cur">_</span></pre>
+</section>
+</main>
+
+<footer>
+  <p>free mode: public OTP endpoints only. 30 bhejo to 6-12 pahunchenge. koi login nahi, koi key nahi, koi paisa nahi.</p>
+</footer>
+
+<div id="terms" class="modal">
+  <div class="sheet">
+    <div class="bar"><span>terms_and_conditions.md</span><button id="closeTerms">x</button></div>
+    <div class="body">
+      <h2>1. Service</h2>
+      <p>This tool triggers SMS and voice calls at a phone number by hitting the public "send OTP" interfaces of third-party services. It is a fan-out dispatcher, not a telecom operator.</p>
+      <h2>2. Free</h2>
+      <p>No account, no login, no API key, no payment. Nothing to sign up for. The operator pays nothing and you pay nothing.</p>
+      <h2>3. No guarantee</h2>
+      <p>Delivery is best-effort. Third-party endpoints change without notice, rate-limit, add captchas, or go offline. A run of 30 may deliver 6, or 15. No refunds because there is nothing to refund.</p>
+      <h2>4. Limits</h2>
+      <p>Per IP: 3 runs per 10 minutes. Per run: 10, 20 or 30 units. The operator's own numbers receive a doubled payload.</p>
+      <h2>5. Fair use</h2>
+      <p>You are abusing free tiers of other companies. Do not expect to drain a number for hours and have everything stay up. Some carriers filter high-volume senders and deliver in delayed clumps.</p>
+      <h2>6. Data</h2>
+      <p>Only the number you type is sent onward. Nothing is stored server-side; rate-limit counters live in memory and vanish on redeploy. No cookies, no analytics, no accounts.</p>
+      <h2>7. Liability</h2>
+      <p>Provided as-is. If your target gets annoyed, or a provider blocks your IP, that is outside the operator's control and liability.</p>
+      <h2>8. Scope</h2>
+      <p>Intended for Indian (+91) mobiles. Other country codes may partially work. Not for commercial bulk messaging — use a real gateway for that.</p>
+      <h2>9. Credit</h2>
+      <p>Built and maintained by <strong>Raj Developer</strong>. The on-page watermark must remain visible in any redeployment.</p>
+      <p class="fine">By ticking the box you confirm you have a reason to ring someone's phone and that you accept all of the above.</p>
+      <button id="accept" class="exec">[ accept ]</button>
+    </div>
+  </div>
+</div>
+
+
+
+
